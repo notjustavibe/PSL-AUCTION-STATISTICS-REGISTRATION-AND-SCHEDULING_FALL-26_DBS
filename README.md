@@ -181,8 +181,7 @@ The schema is a useful place to see SQL in action: DDL defines tables, views, in
 | `gui_settings.json` | Remembers GUI preferences such as dark mode and text size. |
 | `psl_2027_player_stats.csv` / `psl_2027_player_stats.json` | Example season-stat export files. |
 | `build_exe.bat` / `psl.spec` | Windows PyInstaller build helper and its packaging configuration. |
-| `SQL VIVA.md` / `SQL VIVA.pdf` | Short SQL viva notes. |
-| `PSL Project Structure and SQL Viva Guide.pdf` | Longer walkthrough of the project and its SQL viva topics. |
+
 
 ## Tests
 
